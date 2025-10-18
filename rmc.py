@@ -1,0 +1,22 @@
+cidades_rmc = [
+    "Americana",
+    "Artur Nogueira",
+    "Campinas",
+    "Cosmópolis",
+    "Engenheiro Coelho",
+    "Holambra",
+    "Hortolândia",
+    "Indaiatuba",
+    "Itatiba",
+    "Jaguariúna",
+    "Monte Mor",
+    "Morungaba",
+    "Nova Odessa",
+    "Paulínia",
+    "Pedreira",
+    "Santa Bárbara d'Oeste",
+    "Santo Antônio de Posse",
+    "Sumaré",
+    "Valinhos",
+    "Vinhedo"
+]
